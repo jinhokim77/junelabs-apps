@@ -1,0 +1,50 @@
+[
+  {
+    "id": "stationery-td",
+    "name": "Stationery TD",
+    "bundle": "app.junelabs.stationerytd",
+    "build": "202611240737",
+    "time": "2026-11-24T15:37:41Z",
+    "tagline": "Tower defense on your desk"
+  },
+  {
+    "id": "june-arcade",
+    "name": "June Arcade",
+    "bundle": "app.junelabs.arcade",
+    "build": "202611240739",
+    "time": "2026-11-24T15:42:10Z",
+    "tagline": "The whole arcade, with Juno"
+  },
+  {
+    "id": "nightlight-ai",
+    "name": "Nightlight",
+    "bundle": "app.junelabs.nightlightai",
+    "build": "202611241903",
+    "time": "2026-11-25T03:04:21Z",
+    "tagline": "Chat, draw, play and talk with Lite, Glowy and Nova"
+  },
+  {
+    "id": "nightlight-knight",
+    "name": "Nightlight Knight",
+    "bundle": "app.junelabs.nightlight",
+    "build": "202611291522",
+    "time": "2026-11-29T23:22:22Z",
+    "tagline": "A tin knight vs the windup toys, by nightlight"
+  },
+  {
+    "id": "midnight-kickoff",
+    "name": "Midnight Kickoff",
+    "bundle": "app.junelabs.kickoff",
+    "build": "202611291523",
+    "time": "2026-11-29T23:23:18Z",
+    "tagline": "Toy soccer on the desk at midnight: the Shelf Team vs the windups"
+  },
+  {
+    "id": "frontline-td",
+    "name": "Frontline TD",
+    "bundle": "app.junelabs.frontlinetd",
+    "build": "202612051049",
+    "time": "2026-12-05T18:49:38Z",
+    "tagline": "Upgrade your towers and hold the line against robots, hidden enemies and the boss"
+  }
+]
